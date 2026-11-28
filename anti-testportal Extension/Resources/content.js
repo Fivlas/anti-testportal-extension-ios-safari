@@ -71,8 +71,7 @@ function apply(raw) {
     else style.remove();
 
     if (
-        settings.stealth ||
-        settings.extraTime &&
+        (settings.stealth || settings.extraTime) &&
         !pageScriptInjected &&
         typeof scriptFor === "function"
     ) {
