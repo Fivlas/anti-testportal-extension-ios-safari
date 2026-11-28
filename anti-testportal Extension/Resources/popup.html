@@ -1,11 +1,59 @@
 <!DOCTYPE html>
-<html>
+<html lang="pl" class="restoring">
+
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Ustawienia Anti-Testportal</title>
     <link rel="stylesheet" href="popup.css">
-    <script type="module" src="popup.js"></script>
+    <script src="popup.js" defer></script>
 </head>
+
 <body>
-    <strong>Hello World!</strong>
+    <form class="panel" autocomplete="off">
+        <header class="masthead">
+            <span class="brandmark" aria-hidden="true"></span>
+            <h1>Ustawienia Anti-Testportal</h1>
+            <p class="dek">Zaznacz, co ma ułatwić test.</p>
+        </header>
+
+        <div class="body">
+            <h2 class="section">Wygoda</h2>
+
+            <div class="row">
+                <input class="bubble-input" type="checkbox" id="night" name="night">
+                <label class="text" for="night">
+                    Tryb nocny
+                    <span class="sub">Ciemne tło.</span>
+                </label>
+                <label class="bubble" for="night" aria-hidden="true"></label>
+            </div>
+
+            <h2 class="section">Stealth</h2>
+
+            <div class="row">
+                <input class="bubble-input" type="checkbox" id="stealth" name="stealth">
+                <label class="text" for="stealth">
+                    Bypass stealth
+                    <span class="sub">Focus, widoczność i logowanie.</span>
+                </label>
+                <label class="bubble" for="stealth" aria-hidden="true"></label>
+            </div>
+
+            <div class="row">
+                <input class="bubble-input" type="checkbox" id="extraTime" name="extraTime">
+                <label class="text" for="extraTime">
+                    Dodatkowy czas
+                    <span class="sub">Zatrzymuje licznik testu.</span>
+                </label>
+                <label class="bubble" for="extraTime" aria-hidden="true"></label>
+            </div>
+
+            <footer class="colophon">
+                <span class="where">Działa na Testportal</span>
+                <button class="reset" type="reset">Wyczyść ustawienia</button>
+            </footer>
+        </div>
+    </form>
 </body>
 </html>

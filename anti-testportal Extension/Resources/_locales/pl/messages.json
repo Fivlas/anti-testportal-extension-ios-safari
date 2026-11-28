@@ -1,0 +1,10 @@
+{
+    "extension_name": {
+        "message": "Anti-Testportal",
+        "description": "Nazwa w Ustawieniach Safari → Rozszerzenia."
+    },
+    "extension_description": {
+        "message": "Tryb nocny, stealth (focus i logowanie) oraz dodatkowy czas na egzaminach Testportal.",
+        "description": "Krótki opis w menedżerze rozszerzeń."
+    }
+}

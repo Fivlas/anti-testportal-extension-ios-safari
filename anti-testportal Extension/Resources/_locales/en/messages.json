@@ -1,10 +1,10 @@
 {
     "extension_name": {
-        "message": "anti-testportal Extension",
-        "description": "The display name for the extension."
+        "message": "Anti-Testportal",
+        "description": "Name shown in Safari Settings → Extensions and the toolbar."
     },
     "extension_description": {
-        "message": "This is anti-testportal Extension. You should tell us what your extension does here.",
-        "description": "Description of what the extension does."
+        "message": "Night mode, stealth bypass (focus and logging), and optional extra time on Testportal exam pages.",
+        "description": "Short summary in the browser extension list."
     }
 }
